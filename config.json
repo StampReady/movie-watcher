@@ -1,0 +1,9 @@
+{
+  "region": "US",
+  "confirm_runs": 2,
+  "categories": ["flatrate", "free", "ads", "rent", "buy"],
+  "movies": [
+    { "title": "Dune: Part Two", "year": 2024 },
+    { "title": "Oppenheimer" }
+  ]
+}
